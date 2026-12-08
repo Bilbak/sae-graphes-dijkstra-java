@@ -1,0 +1,16 @@
+# Build
+bin/
+out/
+*.class
+
+# Données de test (fournies par l’IUT, volumineuses)
+graphes/
+reponses/
+
+# IDE
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
