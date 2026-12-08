@@ -63,5 +63,3 @@ Le projet est configuré pour **Eclipse** (`.project` / `.classpath`, JUnit 5) :
 - Sowen CARDON
 - Daria CHEMLOUL
 - Marion PARMENTIER
-
-Dépôt d'origine : [DrDriia/sae2.02-dev-obj-java-graphes](https://github.com/DrDriia/sae2.02-dev-obj-java-graphes)
