@@ -59,7 +59,7 @@ Le projet est configuré pour **Eclipse** (`.project` / `.classpath`, JUnit 5) :
 
 ## Équipe
 
-- Bilal BAKRIM
+- Isaac B.
 - Sowen CARDON
 - Daria CHEMLOUL
 - Marion PARMENTIER
